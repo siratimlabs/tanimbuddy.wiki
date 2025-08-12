@@ -38,7 +38,7 @@ First, you need the tools that make the magic happen:
 Open your terminal (Command Prompt, PowerShell, macOS Terminal — whatever you like) and run:
 
 ```bash
-git clone https://github.com/<your-org>/<your-repo>.git
+git clone https://github.com/siratimlabs/tanimbuddy.git
 cd tanim-buddy
 ````
 
